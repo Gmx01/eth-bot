@@ -1,1 +1,1 @@
-{"last_signal_candle": 1798675200000, "active": null, "heartbeat": "2027-01", "daily": "2027-01-02", "tg_offset": 617327652}
+{"last_signal_candle": 1798891200000, "active": {"side": "short", "signal_candle": 1798891200000, "start_candle": 1798905600000, "entry": 1497.85, "sl": 1562.6489413937322, "tp": 1303.453175818803, "exit_ts": 1799510462.0285091, "warned": false, "taken": null}, "heartbeat": "2027-01", "daily": "2027-01-02", "tg_offset": 617327652}
